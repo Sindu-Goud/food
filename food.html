@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Gallery</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background-color:#f5f5f5
+            color :#000;
+        }
+
+        h1{
+            text-align:center;
+            font-size:35px;
+            font-weight: normal;
+            margin:30px 0;
+        }
+
+        .container{
+            width:95%;
+            margin:auto;
+            text-align:center;
+        }
+
+        .card{
+            display:inline-block;
+            width:260px;
+            margin:15px;
+            padding:10px;
+            border:2px solid transparent;
+            
+            vertical-align:top;
+        }
+
+        .card img{
+            width:100%;
+            height:300px;
+            display :block;
+            object-fit:block;
+        }
+
+        .card h2{
+           
+            font-size:24px;
+            text-align:center;
+            line-height:30px;
+            color:#555;
+
+        
+        }
+
+        .card p{
+            color:gray;
+            line-height:25px;
+        }
+
+
+        hr{
+    width:90%;
+    margin:60px auto;
+    border:1px solid #ddd;
+}
+
+/* About Section */
+
+.about{
+    width:90%;
+    margin:auto;
+    text-align:center;
+}
+
+.about h2{
+    font-size:30px;
+    margin-bottom:30px;
+    font-weight:normal;
+}
+
+.about img{
+    width:70%;
+    height:500px;
+}
+
+.about h3{
+    margin-top:30px;
+    font-size:30px;
+}
+
+.about h4{
+    margin:20px;
+    font-style:italic;
+    color:gray;
+}
+
+.about p{
+    width:90%;
+    margin:20px auto;
+    line-height:30px;
+    font-size:18px;
+}
+
+/* Footer */
+
+.footer{
+    width:90%;
+    margin:50px auto;
+    text-align:left;
+}
+
+.foot{
+    display:inline-block;
+    width:31%;
+    margin:10px;
+    vertical-align:top;
+}
+
+.foot h2{
+    margin-bottom:20px;
+    font-weight:normal;
+}
+
+.post{
+    margin-bottom:20px;
+}
+
+.post img{
+    width:60px;
+    height:60px;
+    vertical-align:middle;
+}
+
+.post div{
+    display:inline-block;
+    margin-left:15px;
+}
+
+.tag{
+    display:inline-block;
+    background:#999;
+    color:white;
+    padding:5px 10px;
+    margin:5px;
+    font-size:14px;
+}
+
+.active{
+    background:black;
+}
+
+       
+    </style>
+
+</head>
+
+<body>
+
+<h1>My Food</h1>
+
+<div class="container">
+
+    <div class="card">
+        <img src="images/sandwich.jpg" alt = "Sandwich">
+        <h2>Perfect Sandwich</h2>
+        <p>A delicious sandwich loaded with fresh vegetables and cheese.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/steak.jpg">
+        <h2>Juicy Steak</h2>
+        <p>Grilled steak served with vegetables and tasty sauce.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/cherries.jpg">
+        <h2>Fresh Cherries</h2>
+        <p>Sweet and healthy cherries picked from the farm.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/wine.jpg">
+        <h2>Vegetable Pasta</h2>
+        <p>Italian pasta mixed with fresh vegetables and herbs.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/popsicle.jpg">
+        <h2>All I Need Is a Popsicle</h2>
+        <p>Lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/salmon.jpg">
+        <h2>Salmon For Your Skin</h2>
+        <p>Once again, some random text to lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+
+    <div class="card">
+        <img src="images/sandwich (1).jpg">
+        <h2>The Perfect Sandwich, A Real Classic</h2>
+        <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/croissant.jpg">
+        <h2>Le French</h2>
+        <p>Lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+</div>
+
+
+
+
+
+<hr>
+
+<section class="about">
+
+    <h2>About Me, The Food Man</h2>
+
+    <img src="images/chef.jpg" alt="Chef">
+
+    <h3>I am Who I Am!</h3>
+
+    <h4>With Passion For Real, Good Food</h4>
+
+    <p>
+        Just me, myself and I, exploring the universe of unknownment.
+        I have a heart of love and an interest in lorem ipsum.
+        I want to share my world with you. Praesent tincidunt sed
+        tellus ut rutrum. Sed vitae justo condimentum, porta lectus
+        vitae, ultricies congue gravida diam non fringilla.
+    </p>
+
+</section>
+
+<hr>
+
+<footer class="footer">
+
+    <div class="foot">
+        <h2>FOOTER</h2>
+
+        <p>
+            Praesent tincidunt sed tellus ut rutrum.
+            Sed vitae justo condimentum, porta lectus vitae.
+        </p>
+    </div>
+
+    <div class="foot">
+        <h2>BLOG POSTS</h2>
+
+        <div class="post">
+            <img src="images/workshop.jpg">
+
+            <div>
+                <h4>Lorem</h4>
+                <p>Sed mattis nunc</p>
+            </div>
+        </div>
+
+        <div class="post">
+            <img src="images/gondol.jpg">
+
+            <div>
+                <h4>Ipsum</h4>
+                <p>Praes tincidunt</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="foot">
+
+        <h2>POPULAR TAGS</h2>
+
+        <span class="tag active">Travel</span>
+        <span class="tag">New York</span>
+        <span class="tag">Dinner</span>
+        <span class="tag">Salmon</span>
+        <span class="tag">France</span>
+        <span class="tag">Drinks</span>
+        <span class="tag">Ideas</span>
+        <span class="tag">Flavors</span>
+        <span class="tag">Cuisine</span>
+        <span class="tag">Chicken</span>
+        <span class="tag">Fried</span>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>
